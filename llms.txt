@@ -1,0 +1,43 @@
+# Apps by Max Lottermoser
+
+> Official [app directory](https://lottermosermax.github.io/) with product details, support and privacy information. App Store links are included where confirmed.
+
+## Tap Timer
+
+Build a routine on iPhone. Feel each change on Apple Watch, even when your phone stays at home.
+
+- [Tap Timer Overview](https://lottermosermax.github.io/TapTimer/app/en/)
+- [Tap Timer App Store](https://apps.apple.com/app/id6743085630)
+- [Tap Timer Support](https://lottermosermax.github.io/TapTimer/support.html)
+- [Tap Timer Privacy](https://lottermosermax.github.io/TapTimer/)
+
+## Mnemo
+
+Keep flashcards in sight with widgets and review what you’ve learned in short study sessions.
+
+- [Mnemo App Store](https://apps.apple.com/app/id6761850184)
+- [Mnemo Support](https://lottermosermax.github.io/Mnemo/support.html)
+- [Mnemo Privacy](https://lottermosermax.github.io/Mnemo/)
+
+## Bloom
+
+Pause for a daily reflection and keep your thoughts together in a personal journal.
+
+- [Bloom App Store](https://apps.apple.com/app/id6749644902)
+- [Bloom Support](https://lottermosermax.github.io/Bloom/support.html)
+- [Bloom Privacy](https://lottermosermax.github.io/Bloom/)
+
+## PiA Kompass
+
+Prepare for the German psychotherapy licensing exam with a study plan, flashcards and practice questions.
+
+- [PiA Kompass Overview](https://lottermosermax.github.io/PiAKompass/)
+- [PiA Kompass Support](https://lottermosermax.github.io/PiAKompass/support.html)
+- [PiA Kompass Privacy](https://lottermosermax.github.io/PiAKompass/datenschutz.html)
+
+## PromptSpeak
+
+Listen to written text, adjust the voice and speed, then export the audio as a WAV or MP3 file.
+
+- [PromptSpeak Support](https://lottermosermax.github.io/PromptSpeak-TTS/support.html)
+- [PromptSpeak Privacy](https://lottermosermax.github.io/PromptSpeak-TTS/)
