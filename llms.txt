@@ -34,7 +34,8 @@ Pause for a daily reflection and keep your thoughts together in a personal journ
 
 Prepare for the German psychotherapy licensing exam with a study plan, flashcards and practice questions.
 
-- [PiA Kompass Overview](https://lottermosermax.github.io/PiAKompass/)
+- [PiA Kompass in English](https://lottermosermax.github.io/PiAKompass/app/en/): German-language psychotherapy exam preparation for iPhone, iPad and Mac.
+- [PiA Kompass auf Deutsch](https://lottermosermax.github.io/PiAKompass/)
 - [PiA Kompass Support](https://lottermosermax.github.io/PiAKompass/support.html)
 - [PiA Kompass Privacy](https://lottermosermax.github.io/PiAKompass/datenschutz.html)
 
