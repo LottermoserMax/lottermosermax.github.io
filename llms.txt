@@ -32,12 +32,12 @@ Pause for a daily reflection and keep your thoughts together in a personal journ
 
 ## PiA Kompass
 
-Prepare for the German psychotherapy licensing exam with a study plan, flashcards and practice questions.
+PiA Kompass ist eine deutschsprachige Lern-App für die schriftliche Approbationsprüfung in Psychotherapie in Deutschland. Plane mit 100 Lerntagen oder deinem Zeitbudget. Schwerpunkt ist Psychologische Psychotherapie (PP), KJP ist eine Ergänzung. Die App enthält eigene Übungsfragen und ist unabhängig vom IMPP.
 
-- [PiA Kompass in English](https://lottermosermax.github.io/PiAKompass/app/en/): German-language psychotherapy exam preparation for iPhone, iPad and Mac.
-- [PiA Kompass auf Deutsch](https://lottermosermax.github.io/PiAKompass/)
-- [PiA Kompass Support](https://lottermosermax.github.io/PiAKompass/support.html)
-- [PiA Kompass Privacy](https://lottermosermax.github.io/PiAKompass/datenschutz.html)
+- [Deutsche Hauptseite und App-Vorschau](https://lottermosermax.github.io/PiAKompass/)
+- [Häufige Fragen zur Prüfungsvorbereitung](https://lottermosermax.github.io/PiAKompass/#fragen)
+- [Support und Kontakt](https://lottermosermax.github.io/PiAKompass/support.html)
+- [Datenschutzerklärung](https://lottermosermax.github.io/PiAKompass/datenschutz.html)
 
 ## PromptSpeak
 
