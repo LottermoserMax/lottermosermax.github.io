@@ -6,6 +6,8 @@ User-agent: CCBot
 User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: PerplexityBot
+Disallow: /impressum.html
+Disallow: /Mnemo/impressum.html
 Disallow: /PiAKompass/impressum.html
 
 User-agent: *
