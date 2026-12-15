@@ -13,7 +13,10 @@ Build a routine on iPhone. Feel each change on Apple Watch, even when your phone
 
 ## Mnemo
 
-Keep flashcards in sight with widgets and review what you’ve learned in short study sessions.
+Flip flashcards and answer questions on your iPhone or iPad Home Screen. Create cards on Mac and hide labels on diagrams. Free widgets use sample decks. A one-time Pro purchase unlocks personal decks in widgets and FSRS scheduling.
+
+- [Mnemo features and FAQ](https://lottermosermax.github.io/Mnemo/app/en/)
+- [Mnemo guides](https://lottermosermax.github.io/Mnemo/llms.txt)
 
 - [Mnemo App Store](https://apps.apple.com/app/id6761850184)
 - [Mnemo Support](https://lottermosermax.github.io/Mnemo/support.html)
